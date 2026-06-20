@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": 1762506758716,
+      "pname": "Avocado",
+      "category": "fruits",
+      "price": "280",
+      "qty": "1",
+      "image": "/uploads/1762506758709_avocado.jpg"
+    },
+    {
+      "pid": null,
+      "product_name": "Tomato",
+      "category": "vegetables",
+      "price": 60,
+      "qty": "5",
+      "product_image": "/uploads/1762507038871_tamato.jpg",
+      "farmer_id": 1
+    },
+    {
+      "pid": 1,
+      "category": "fruits",
+      "price": "85",
+      "qty": "4",
+      "product_image": "/uploads/1762521782807_apple.jpg"
+    }
+  ]
+}
